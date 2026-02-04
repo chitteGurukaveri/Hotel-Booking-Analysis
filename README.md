@@ -1,7 +1,4 @@
 # Hotel-Booking-Analysis
-Hotel Booking Analysis using Python Exploratory Data Analysis (EDA) on hotel booking data to uncover patterns, cancellation trends, customer behavior, and occupancy insights using Pandas, NumPy, Matplotlib, and Seaborn.
-# Hotel Booking Analysis using Python
-
 ## 📌 Overview
 This project focuses on **Exploratory Data Analysis (EDA)** of a hotel booking dataset.  
 The goal is to uncover **booking patterns, cancellation trends, customer behavior, and occupancy insights** that can help hotels improve decision-making and customer retention.
